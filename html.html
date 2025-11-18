@@ -1,0 +1,186 @@
+<!-- Professional NIVASI Landing Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIVASI – Society Management System | iClick Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; background: #f6f9fc; color:#333; }
+    header { background:#2575fc; padding:60px 20px; text-align:center; color:#fff; position:relative; }
+    header h1 { font-size:48px; margin:0; font-weight:700; animation: fadeInDown 1.2s ease-out forwards; opacity:0; }
+    header p { font-size:20px; margin-top:10px; opacity:0.9; }
+
+    nav { background:#ffffff; padding:15px 20px; display:flex; justify-content:center; gap:40px; box-shadow:0 2px 8px rgba(0,0,0,0.15); position:sticky; top:0; z-index:100; }
+    nav a { font-weight:600; color:#2575fc; text-decoration:none; }
+
+    section { background:#fff; margin:30px auto; padding:30px; border-radius:12px; width:90%; max-width:1100px; box-shadow:0 4px 15px rgba(0,0,0,0.08); }
+    h2 { color:#2575fc; margin-bottom:10px; font-size:30px; }
+    ul { line-height:1.8; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+    .box { background:#e8f0ff; padding:20px; border-radius:10px; border-left:5px solid #2575fc; transition:transform 0.25s ease, box-shadow 0.25s ease; cursor:pointer; }
+
+    footer { background:#0d1b2a; padding:20px; color:#fff; text-align:center; margin-top:50px; }
+  
+
+.logo-normal { margin-top:20px; display:flex; justify-content:center; }
+.logo-normal img { width:180px; height:auto; border-radius:0; object-fit:contain; }
+.logo-circle img { width:130px; height:130px; object-fit:cover; border-radius:50%; }
+@keyframes fadeInDown { 0% { opacity:0; transform: translateY(-30px); } 100% { opacity:1; transform: translateY(0); } }
+.box:hover { transform: translateY(-6px); box-shadow:0 8px 20px rgba(0,0,0,0.18); }
+section:hover h2 { color:#1253c4; transition:0.3s; }
+.watermark {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-30deg);
+  font-size: 120px;
+  font-weight: 700;
+  color: rgba(0,0,0,0.05);
+  pointer-events:none;
+  user-select:none;
+  z-index:0;
+}
+</style>
+</head>
+<body>
+<div class="watermark">NIVASI</div>
+<header>
+  
+  
+  
+  <h1>NIVASI – Smart Society Management</h1>
+  <p>By iClick Solutions</p>
+</header>
+
+<nav>
+  <a href="#modules">Modules</a>
+  <a href="#features">Features</a>
+  <a href="#support">Support</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="modules">
+  <h2>NIVASI Application Modules</h2>
+  <div class="grid-3">
+    <div class="box"><i class="fas fa-user-shield"></i> <strong> Admin Panel</strong></div>
+    <div class="box"><i class="fas fa-home"></i> <strong> Flat Owner Dashboard</strong></div>
+    <div class="box"><i class="fas fa-tools"></i> <strong> Maintenance</strong></div>
+    <div class="box"><i class="fas fa-receipt"></i> Payment History</div>
+    <div class="box"><i class="fas fa-building"></i> Flat History</div>
+    <div class="box"><i class="fas fa-file-invoice"></i> Billing History</div>
+    <div class="box"><i class="fas fa-rotate"></i> Auto Billing</div>
+    <div class="box"><i class="fas fa-comment-dots"></i> Complaints</div>
+    <div class="box"><i class="fas fa-money-bill"></i> Manual Payment</div>
+    <div class="box"><i class="fas fa-file-alt"></i> Society Documents</div>
+    <div class="box"><i class="fas fa-chart-line"></i> Reports</div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Key Features</h2>
+
+  <h3>1) Automated Maintenance Management</h3>
+  <ul>
+    <li>Secure storage of complete society maintenance structure and records.</li>
+    <li>Automatic slip generation with predefined rules.</li>
+    <li>Full customization of components and parameters.</li>
+    <li>Shows previous dues, arrears, adjustments, and current bills.</li>
+  </ul>
+
+  <h3>2) Transparent Calculation System</h3>
+  <ul>
+    <li>Automatic calculation of all charges with 100% accuracy.</li>
+    <li>Supports per-flat and per–sq. ft. calculations.</li>
+    <li>Automatic interest calculation for pending dues.</li>
+  </ul>
+
+  <h3>3) Advanced Bill Generation</h3>
+  <ul>
+    <li>Fully automated billing — monthly/quarterly/yearly.</li>
+    <li>Unique bill numbers for tracking.</li>
+  </ul>
+
+  <h3>4) Admin Control & Customization</h3>
+  <ul>
+    <li>Admin can configure charges, billing cycles, penalties, and interest rules.</li>
+    <li>Export reports to Excel & PDF.</li>
+    <li>Complete audit trail.</li>
+    <li>Supports custom auditor formats.</li>
+  </ul>
+
+  <h3>5) Member-Friendly Features</h3>
+  <ul>
+    <li>Members can download maintenance slips anytime.</li>
+    <li>View previous bills & payments.</li>
+    <li>Notifications for bills, dues, and payments.</li>
+  </ul>
+</section>
+
+<section id="support">
+  <h2>Service & Support</h2>
+  <ul>
+    <li>Support via Call, WhatsApp, and Email.</li>
+    <li>Major changes/custom work will be chargeable.</li>
+    <li>Regular updates provided.</li>
+  </ul>
+
+  <h2>Data Security & Privacy</h2>
+  <ul>
+    <li>Data stored securely with confidentiality.</li>
+    <li>No third‑party sharing without consent.</li>
+    <li>Periodic backups to avoid data loss.</li>
+  </ul>
+
+  <h2>Audit & Compliance</h2>
+  <ul>
+    <li>Audit reports generated as required.</li>
+    <li>Custom auditor formats available.</li>
+  </ul>
+
+  <h2>Liability</h2>
+  <ul>
+    <li>Company not liable for incorrect data entered by society.</li>
+  </ul>
+</section>
+
+<section id="pricing">
+  <h2>Charges / Quotation</h2>
+  <h3>1) Society Maintenance Application</h3>
+  <p><strong>₹13 per flat per month</strong></p>
+  <p>Includes Maintenance module, Member management, Auto billing, Dues tracking, Admin panel, Updates & Support.</p>
+
+  <h3>2) Optional – Online Payment + Auto Receipts</h3>
+  <p>UPI/Card/Net Banking integration with auto receipt.</p>
+  <p>Gateway charges as per provider.</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>iClick Solutions delivers digital solutions including Society Apps, Payment Systems, and IoT Automation.</p>
+
+  <h3>Previous Projects</h3>
+  <ul>
+    <li><strong>Automatic Water Supply / Parking Light System (IoT)</strong> — deployed in Heramb Vatika, Badlapur.</li>
+    <li><strong>R K Thakre Patsanstha</strong> — complete collection management system.</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Company Details</h2>
+  <p><strong>iClick Solutions</strong></p>
+  <p><strong>Contact Person:</strong> Neha Amol Deshmukh</p>
+  <p><strong>Email:</strong> iclicksolutions06@gmail.com</p>
+  <p><strong>Phone:</strong> 7499983051</p>
+</section>
+
+<footer>
+  © 2025 iClick Solutions. All Rights Reserved.
+</footer>
+
+</body>
+</html>
